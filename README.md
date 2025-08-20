@@ -1,3 +1,4 @@
 # Frontend Mentor - Blog preview card
 
-![Design preview for the Blog preview card coding challenge](./preview.jpg)
+![Design preview PC version](./design/desktop-design.jpg)
+![Design preview Mobile version](./design/mobile-design.jpg)

@@ -54,6 +54,11 @@ body{
   font-weight: 800;
 }
 
+.card-title:hover{
+  cursor: pointer;
+  color: #f5d04e;
+}
+
 .card-desc{
   color: gray;
   line-height: 1.5;
