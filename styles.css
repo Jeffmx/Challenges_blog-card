@@ -1,0 +1,85 @@
+@font-face{
+  font-family: "Figtree";
+  src: url(assets/fonts/Figtree-Medium.ttf);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Figtree";
+  font-weight: 500;
+}
+
+html{
+  background-color: #f5d04e;
+  height: 100svh;
+  width: 100%;
+}
+
+body{
+  height: 100%;
+  align-content: center;
+  justify-items: center;
+}
+
+.card-container{
+  box-shadow: 10px 10px black;
+  background-color: white;
+  border: 2px solid black;
+  flex-direction: column;
+  border-radius: 20px;
+  display: flex;
+  padding: 25px;
+  height: auto;
+  width: 400px;
+  gap: 20px;
+
+  img{
+    border-radius: 10px;
+  }
+}
+
+.card-type{
+  background-color: #f5d04e;
+  width: fit-content;
+  padding: 5px 15px;
+  font-size: 16px;
+  font-weight: 800;
+  border-radius: 5px;
+}
+
+.card-title{
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.card-desc{
+  color: gray;
+  line-height: 1.5;
+}
+
+.card-autor{
+  gap: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  img{
+    width: 40px;
+  }
+}
+
+.card-autor-name{
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.attribution{
+  margin-top: 20px;
+
+  a{
+    color: blue;
+    text-decoration: none;
+  }
+}
